@@ -1,0 +1,8 @@
+DELETE FROM ecommerce121_synchronization_log_item;
+DELETE FROM ecommerce121_synchronization_log_item_entity;
+DELETE FROM ecommerce121_synchronization_log_item_request;
+
+
+ALTER TABLE ecommerce121_synchronization_log_item AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_synchronization_log_item_entity AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_synchronization_log_item_request AUTO_INCREMENT = 1;

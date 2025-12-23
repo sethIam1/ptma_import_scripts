@@ -1,0 +1,14 @@
+ALTER TABLE ecommerce121_band AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_brand AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_brand_certification AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_brand_series AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_buckle AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_buckle_characteristic AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_calibre AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_calibre_movement_type AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_case_shape AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_material AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_product_band AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_product_complication_details AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_shipping_rate_additional_amount AUTO_INCREMENT = 1;
+ALTER TABLE ecommerce121_warranty_preowned AUTO_INCREMENT = 1;
